@@ -46,7 +46,7 @@
     "postcss": "8.5.26",
     "autoprefixer": "10.4.17",
     "jest": "30.4.2",
-    "@testing-library/react": "14.2.0",
+    "@testing-library/react": "16.3.3",
     "@testing-library/jest-dom": "6.4.0",
     "@types/jest": "30.0.0"
   }
